@@ -1,0 +1,42 @@
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vinos y Licores</title>
+    <!-- Fuente Lato -->
+    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap" rel="stylesheet" />
+    <!-- Estilos -->
+    <link rel="stylesheet" href="/VINOTERIA/Utilidades/CSS/normalize.css" />
+    <link rel="stylesheet" href="/VINOTERIA/Utilidades/CSS/styles.css" />
+    <link rel="shortcut icon" href="/VINOTERIA/Utilidades/img/logo.jpg" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- Encabezado -->
+    <header>
+        <nav class="navbar">
+            <ul>
+                <!-- Logo -->
+                <li class="logo-item"><a href="/VINOTERIA/Vistas/indexadmin.php""><img src="
+                        /VINOTERIA/Utilidades/img/logo.jpg" alt="logo" /></a>
+                </li>
+
+                <li><a href="/VINOTERIA/index.php?idc=ADMINISTRADOR">INICIO</a></li>
+
+                <!-- Buscador -->
+                <li class="buscador">
+                    <input type="search" name="buscar" id="buscar" placeholder="Buscar producto" />
+                    <button><img src="/VINOTERIA/Utilidades/img/lupa.png" alt="lupa" /></button>
+                </li>
+
+                <li><a href="/VINOTERIA/index.php?idc=CONTACTO">CONTACTANOS</a></li>
+
+                <!-- Íconos de usuario y carrito -->
+                <li><a href="/VINOTERIA/index.php?idc=CRUD">Panel de Administrador</a></li>
+                <li><a href=""><?php echo $_SESSION['name']; ?></a></li>
+                <li><a href="/VINOTERIA/index.php?idc=CERRARSESION">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>

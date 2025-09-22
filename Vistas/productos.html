@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Prodcutos</title>
+        <!-- Fuente Lato -->
+        <link
+            href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap"
+            rel="stylesheet" />
+        <!-- Estilos -->
+        <link rel="stylesheet" href="../Utilidades/CSS/normalize.css" />
+        <link rel="stylesheet" href="../Utilidades/CSS/styles.css" />
+        <link rel="shortcut icon" href="../Utilidades/img/logo.jpg" />
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+            crossorigin="anonymous">
+    </head>
+
+    <body>
+        <!-- Encabezado -->
+        <header>
+            <nav class="navbar">
+                <ul>
+                    <!-- Logo (opcional) -->
+                    <li class="logo-item"><a href="../index.html"><img
+                                src="../Utilidades/img/logo.jpg"
+                                alt="logo" /></a></li>
+
+                    <li><a href="../index.html">INICIO</a></li>
+                    <li><a href="Vistas/vinos.html">VINOS</a></li>
+                    <li><a href="Vistas/licoresydestilados.html">LICORES Y
+                            DESTILADOS</a></li>
+                    <li><a
+                            href="Vistas/acompañamientos.html">ACOMPAÑAMIENTOS</a></li>
+                    <li><a href="Vistas/marcas.html">MARCAS</a></li>
+
+                    <!-- Buscador -->
+                    <li class="buscador">
+                        <input
+                            type="search"
+                            name="buscar"
+                            id="buscar"
+                            placeholder="Buscar producto" />
+                        <button><img src="../Utilidades/img/lupa.png"
+                                alt="lupa" /></button>
+                    </li>
+
+                    <li><a href="contactanos.html">CONTACTANOS</a></li>
+                    <li><a href="nosotros.html">NOSOTROS</a></li>
+
+                    <!-- Íconos de usuario y carrito -->
+                    <li>
+                        <a href="admin.html"><img
+                                src="../Utilidades/img/user.png"
+                                alt="usuario" /></a>
+                    </li>
+                    <li>
+                        <a href="carrito.html"><img
+                                src="../Utilidades/img/car.png"
+                                alt="carrito" /></a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="shadow-lg p-3 mb-5 bg-body-tertiary rounded"></div>
+        <!-- Banner (opcional) -->
+        <section class="banner">
+            <div class="banner-text">
+                <h1>VINOS</h1>
+                <p>Encuentra aquí tu Vino favorito</p>
+            </div>
+        </section>
+
+        <!-- Contenedor principal para filtro + productos -->
+        <main class="contenedor-principal">
+            <!-- Barra lateral (filtrar) -->
+            <section class="filtrar">
+                <h2>Filtrar por:</h2>
+                <hr />
+                <p class="titulo-cat">Categorías</p>
+                <a href="tequilas.html">Tequila</a><br />
+                <a href="ron.html">Ron</a><br />
+                <a href="whisky.html">Whisky</a><br />
+                <a href="vodka.html">Vodka</a><br />
+                <a href="ginebra.html">Ginebra</a><br />
+                <a href="mezcal.html">Mezcal</a><br />
+                <a href="cremasLicores.html">Cremas y Licores</a><br />
+            </section>
+
+            <!-- Productos en grid -->
+            <section id="idproductos" class="productos">
+                <h2>VINOS</h2>
+                <div class="grid-productos">
+                    <!-- Tarjeta 1 -->
+                    <a class="nav-link active" href>
+                        <div class="card  id="idcol"">
+                            <div class="img-container">
+                                <img
+                                    src="../Utilidades/img/Tribos Ensamble.png"
+                                    alt="Tribos Ensamble 750ml" />
+                            </div>
+                            <div class="info">
+                                <h3 id="idnombre">Tribos Ensamble 750m</h3>
+                                <p class="price" id="idprecio">$535.00</p>
+                            </div>
+                        </div>
+                    </a>
+                    <!-- Tarjeta 2 -->
+                    <a class="nav-link active" href>
+                        <div class="card" id="idcol">
+                            <div class="img-container">
+                                <img
+                                    src="../Utilidades/img/Franciacorta Antica Fratta Essence Naturel 2016, Dozaggio Zero.png"
+                                    alt="Franciacorta Antica Fratta Essence Naturel 2016, Dozaggio Zero 750ml" />
+                            </div>
+                            <div class="info">
+                                <h3 class id="idnombre">Franciacorta Antica
+                                    Fratta Essence Naturel
+                                    2016, Dozaggio Zero 750ml</h3>
+                                <p class="price" id="idprecio">$1,287.00</p>
+                            </div>
+                        </div>
+
+                        <a class="nav-link active" href>
+                            <!-- Tarjeta 3 -->
+                            <div class="card" id="idcol">
+                                <div class="img-container">
+                                    <img
+                                        src="../Utilidades/img/Francis Coppola Blue Label Merlot.png"
+                                        alt="Francis Coppola Blue Label Merlot 750 ml" />
+                                </div>
+                                <div class="info">
+                                    <h3 id="idnombre">Francis Coppola Blue Label
+                                        Merlot 750
+                                        ml</h3>
+                                    <p class="price" id="idprecio">$1,039.00</p>
+                                </div>
+                            </div>
+                        </a>
+                        <!-- Tarjeta 4 -->
+                        <a class="nav-link active" href>
+                            <div class="card" id="idcol">
+                                <div class="img-container">
+                                    <img src="../Utilidades/img/Minotauro.png"
+                                        alt="Minotauro 500ml" />
+                                </div>
+                                <div class="info">
+                                    <h3 id="idnombre">Minotauro 500ml</h3>
+                                    <p class="price" id="idprecio">$1,647.00</p>
+                                </div>
+                            </div>
+                        </a>
+                        <!-- Tarjeta 1 -->
+                        <a class="nav-link active" href>
+                            <div class="card" id="idcol">
+                                <div class="img-container">
+                                    <img
+                                        src="../Utilidades/img/Tribos Ensamble.png"
+                                        alt="Tribos Ensamble 750ml" />
+                                </div>
+                                <div class="info">
+                                    <h3 id="idnombre">Tribos Ensamble 750m</h3>
+                                    <p class="price" id="idprecio">$535.00</p>
+                                </div>
+                            </div>
+                        </a>
+                        <!-- Tarjeta 1 -->
+                        <a class="nav-link active" href>
+                            <div class="card" id="idcol">
+                                <div class="img-container">
+                                    <img
+                                        src="../Utilidades/img/Tribos Ensamble.png"
+                                        alt="Tribos Ensamble 750ml" />
+                                </div>
+                                <div class="info">
+                                    <h3 id="idnombre">Tribos Ensamble 750m</h3>
+                                    <p class="price" id="idprecio">$535.00</p>
+                                </div>
+                            </div>
+                        </a>
+                        <!-- Tarjeta 1 -->
+                        <a class="nav-link active" href>
+                            <div class="card" id="idcol">
+                                <div class="img-container">
+                                    <img
+                                        src="../Utilidades/img/Tribos Ensamble.png"
+                                        alt="Tribos Ensamble 750ml" />
+                                </div>
+                                <div class="info">
+                                    <h3 id="idnombre">Tribos Ensamble 750m</h3>
+                                    <p class="price" id="idprecio">$535.00</p>
+                                </div>
+                            </div>
+                        </a>
+                        <!-- Tarjeta 1 -->
+                        <a class="nav-link active" href>
+                            <div class="card" id="idcol">
+                                <div class="img-container">
+                                    <img
+                                        src="../Utilidades/img/Tribos Ensamble.png"
+                                        alt="Tribos Ensamble 750ml" />
+                                </div>
+                                <div class="info">
+                                    <h3 id="idnombre">Tribos Ensamble 750m</h3>
+                                    <p class="price" id="idprecio">$535.00</p>
+                                </div>
+                            </div>
+                        </a>
+                        <p id="btnenviar" class="btn btn-success ">Enviar
+                            productos</p>
+                    </div>
+                </section>
+            </main>
+
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <address name="direccion" id="direccion">
+                    <p>Dirección: Av. Principal #123, Ciudad, País</p>
+                </address>
+                <section>
+                    <p>Síguenos en redes sociales</p>
+                    <div class="redes-sociales">
+                        <a
+                            href="https://www.facebook.com/Marlenebts7?mibextid=ZbWKwL"
+                            class="icono"><i
+                                class="fab fa-facebook"></i></a>
+                        <a
+                            href="https://instagram.com/maar134340?igshid=YTQwZjQ0NmI0OA=="
+                            class="icono"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </section>
+            </div>
+            <p class="derechos">Todos los Derechos Reservados &copy; 2025</p>
+        </footer>
+
+        <script src="../Utilidades/JS/producto.js"></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"></script>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+            integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+            crossorigin="anonymous"></script>
+    </body>
+</html>

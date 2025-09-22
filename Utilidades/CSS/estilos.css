@@ -1,0 +1,85 @@
+/*id*/
+
+#div1 {
+    color: wheat;
+    font-size: 500%;
+    padding: 20px;
+    font-family: cursive;
+    text-align: left;
+    background-color: violet;
+}
+
+#div2 {
+    color: yellowgreen;
+    font-size: 500%;
+    padding: 20px;
+    font-family: cursive;
+    text-align: center;
+    background-color: blueviolet;
+}
+
+#div3 {
+    color: beige;
+    font-size: 500%;
+    padding: 20px;
+    font-family: cursive;
+    text-align: right;
+    background-color: turquoise;
+}
+
+section {
+    background-color: blanchedalmond;
+    font-size: 500%;
+    padding: 20px;
+    font-family: cursive;
+}
+
+.redes-sociales {
+    margin-top: 20px;
+}
+
+.icono {
+    font-size: 24px;
+    margin-right: 10px;
+    text-decoration: none;
+    color: #333;
+    /* Color de los iconos */
+}
+
+.icono:hover {
+    color: #007bff;
+    /* Cambio de color al hacer hover */
+}
+
+.menuclass li {
+    display: inline-block;
+    border: 0.5px solid red;
+    margin: 25px;
+    padding: 10px;
+}
+
+.menuclass a {
+    text-decoration: none;
+
+}
+.menuclass a:hover {
+    color: #333;
+
+}
+.menuclass li:hover {
+    background-color: chocolate;
+}
+.tituloh1{
+    text-align: center;
+    color: rgb(220, 0, 0);
+}
+
+.footerclass{
+    display: inline-block;
+    background-image: url(../img/logo.jpg);
+    width: max-content;
+    height: max-content;
+}
+.footerclass p{
+   color: white;
+}

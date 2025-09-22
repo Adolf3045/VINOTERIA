@@ -1,0 +1,276 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* -------------- HEADER Y NAV -------------- */
+header {
+  background-color: #f4e2c8; 
+  padding: 10px 0;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content:  space-around;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+.navbar ul li.logo-item {
+  margin-right: auto;
+}
+.navbar ul li.logo-item img {
+  max-height: 40px; 
+  width: auto;
+  display: block; 
+}
+.navbar ul li a {
+  color: black;
+  text-decoration: none;
+  font-weight: 400;
+  padding: 5px 10px;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+.navbar ul li a:hover {
+  background-color: sienna;
+  border-radius:34px;
+}
+.buscador {
+  display: flex;
+  align-items: center;
+}
+.buscador input {
+  padding: 5px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+.buscador button {
+  background-color: #fff;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+.buscador button img {
+  width: 18px;
+  height: 18px;
+}
+
+/* -------------- BANNER -------------- */
+.banner {
+  width: 100%;
+  height: 250px; 
+  background: url('https://via.placeholder.com/1200x250/0b2242/ffffff?text=Banner') no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.banner-text {
+  text-align: center;
+  color: black;
+}
+.banner-text h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.banner-text p {
+  font-size: 1rem;
+}
+
+/* -------------- CARRUSEL -------------- */
+.carrusel-contenedor {
+  max-width: 1200px;
+  margin: 20px auto;
+  position: relative;
+  overflow: hidden;
+  background-color: #fff;
+  border-radius: 5px;
+  padding: 10px;
+}
+.carrusel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.carrusel-img {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  
+}
+.carrusel-img img {
+  display: none; 
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+.carrusel button {
+  background-color: transparent;
+  border: none;
+  color: #333;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 5px;
+  transition: color 0.2s;
+}
+.carrusel button:hover {
+  color: #000;
+}
+
+/* -------------- LAYOUT PRINCIPAL -------------- */
+.contenedor-principal {
+  display: flex;
+  max-width: 1200px;
+  margin: 20px auto;
+  gap: 20px;
+}
+
+/* -------------- FILTRAR -------------- */
+.filtrar {
+  width: 20%;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+}
+.filtrar h2 {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+.titulo-cat {
+  margin-top: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.filtrar a {
+  text-decoration: none;
+  color: #333;
+  font-size: 0.95rem;
+}
+.filtrar a:hover {
+  color: #1e4483;
+}
+
+/* -------------- PRODUCTOS-------------- */
+.productos {
+  flex: 1;
+}
+.productos h2 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  color: #0b2242;
+}
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+.card {
+  background-color: #fff;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+  padding: 10px;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.img-container {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.img-container img {
+  max-height: 100%;
+  object-fit: cover;
+}
+.info {
+  padding: 10px;
+}
+.info h3 {
+  font-size: 1rem;
+  margin: 10px 0;
+}
+.price {
+  font-weight: bold;
+  color: #e53935;
+}
+
+/* -------------- FOOTER -------------- */
+footer {
+  background-color: #f4e2c8;
+  color: black;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-around;
+}
+.footer-content p {
+  margin-bottom: 5px;
+}
+.derechos {
+  font-size: 0.9rem;
+  color: black;
+}
+
+/* -------------------------------------------------
+   Imágenes de producto
+------------------------------------------------- */
+.product-img {
+  display: block;
+  height: 60px;         /* altura uniforme */
+  width: auto;          /* mantiene proporción */
+  object-fit: cover;    /* recorta centrado si es necesario */
+  border-radius: 4px;   /* esquinas redondeadas */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* -------------------------------------------------
+   filas de tabla
+------------------------------------------------- */
+.table-hover tbody tr:hover {
+  background-color: rgba(0, 123, 255, 0.05);
+}
+
+.login-bg {
+  background: url('../img/ocean.jpg') no-repeat center center;
+  background-size: cover;
+}
+
+/* -------------------------------------------------
+   Tarjeta de login
+------------------------------------------------- */
+.login-card {
+  max-width: 420px;
+  width: 100%;
+  border-radius: 1rem;
+  background-color: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.object-fit-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

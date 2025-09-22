@@ -1,0 +1,62 @@
+
+    .wine-card {
+        background-color: #fff;
+        border: 1px solid #8B0000;
+        border-radius: .75rem;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        margin-top: 2rem;
+    }
+    .wine-header {
+        background-color: #8B0000;
+        color: #F8EBDD;
+        border-top-left-radius: .75rem;
+        border-top-right-radius: .75rem;
+        padding: 1rem 1.5rem;
+        font-family: 'Georgia', serif;
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    .wine-card .table thead {
+        background-color: #6B0F1A;
+        color: #F8EBDD;
+        border-bottom: none;
+    }
+    .wine-card .table th,
+    .wine-card .table td {
+        vertical-align: middle;
+    }
+    .wine-card .btn-warning {
+        background-color: #C08B00;
+        border-color: #C08B00;
+    }
+    .wine-card .btn-warning:hover {
+        background-color: #A67C00;
+        border-color: #A67C00;
+    }
+    .wine-card .btn-danger {
+        background-color: #8B0000;
+        border-color: #8B0000;
+    }
+    .wine-card .btn-danger:hover {
+        background-color: #6B0000;
+        border-color: #6B0000;
+    }
+    .contact-title {
+        color: #6B0F1A;
+        font-family: 'Georgia', serif;
+        margin-bottom: 2rem;
+    }
+    .contact-card {
+        border-radius: 1rem;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        padding: 2rem;
+        background-color: #fff;
+    }
+    .contact-icon {
+        width: 50px;
+        height: auto;
+    }
+    .form-label {
+        color: #4B0000;
+        font-weight: bold;
+    }
